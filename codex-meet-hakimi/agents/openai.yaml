@@ -1,0 +1,4 @@
+interface:
+  display_name: "codex-meet-hakimi"
+  short_description: "从 Codex 或哈基米主动发起讨论，读取对方回复并连续追问"
+  default_prompt: "用 $codex-meet-hakimi 请对方独立评审这个方案，再整理共识与分歧。"
